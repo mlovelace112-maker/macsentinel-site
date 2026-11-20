@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacSentinel</title>
+<meta name="description" content="MacSentinel is an on-device malware and persistence scanner for macOS.">
+<style>
+  :root { --bg:#fbfbfd; --fg:#1d1d1f; --muted:#5a5a60; --accent:#0a66c2; --card:#fff; --line:#e3e3e8; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111114; --fg:#f2f2f5; --muted:#a3a3ab; --accent:#5aa9ff; --card:#1a1a1f; --line:#2c2c33; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:56px 16px 72px; }
+  h1 { font-size:2.4rem; margin:0 0 .2em; letter-spacing:-.02em; }
+  .tag { color:var(--muted); font-size:1.15rem; margin:0 0 2.2em; }
+  h2 { font-size:1.25rem; margin:2.2em 0 .6em; }
+  ul { padding-left:1.2em; } li { margin:.35em 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+  code { font:.9em ui-monospace, SFMono-Regular, Menlo, monospace; }
+  a { color:var(--accent); }
+  footer { margin-top:3em; color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); padding-top:1.2em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>MacSentinel</h1>
+  <p class="tag">An on-device malware and persistence scanner for macOS.</p>
+
+  <div class="card">
+    MacSentinel checks a Mac for known malware and suspicious launch items. All scanning happens locally.
+    No files, hashes or telemetry ever leave the machine.
+  </div>
+
+  <h2>What it does today</h2>
+  <ul>
+    <li><strong>On-demand scans:</strong> hashes files (SHA-256) and compares them against a local list of known-malware hashes.</li>
+    <li><strong>Code-signing checks:</strong> verifies the code signature of executables and flags unsigned ones.</li>
+    <li><strong>Persistence review:</strong> inspects LaunchAgents and LaunchDaemons and flags items that download or run code from unusual locations.</li>
+    <li><strong>Quarantine:</strong> moves flagged files into a vault, where they can be restored or deleted.</li>
+  </ul>
+
+  <h2>Planned: real-time protection</h2>
+  <p>
+    The next version adds an <strong>Endpoint Security system extension</strong>
+    (<code>com.apple.developer.endpoint-security.client</code>). It will receive file-open, file-write and
+    process-exec events so the same hash and code-signing checks can run the moment a file is opened or
+    launched. It will also alert when a new LaunchAgent or LaunchDaemon appears. Every event is processed
+    on-device.
+  </p>
+
+  <h2>Distribution</h2>
+  <ul>
+    <li>Native macOS app (Swift / SwiftUI), signed with Developer ID and notarized by Apple.</li>
+    <li>Requires the user to grant Full Disk Access and to approve the system extension in System Settings.</li>
+    <li>Built for personal use by an independent developer.</li>
+  </ul>
+
+  <footer>
+    Contact: <a href="https://github.com/mlovelace112-maker">github.com/mlovelace112-maker</a>
+    · <a href="https://github.com/mlovelace112-maker/macsentinel-site/issues">open an issue</a>
+  </footer>
+</main>
+</body>
+</html>
