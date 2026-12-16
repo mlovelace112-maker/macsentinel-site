@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>MacSentinel</title>
+    <link>https://mlovelace112-maker.github.io/macsentinel-site/appcast.xml</link>
+    <language>en</language>
+    <item>
+      <title>MacSentinel 0.8.3</title>
+      <pubDate>Wed, 16 Dec 2026 10:21:51 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.8.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Threat feeds stay fresh</p>
+<ul>
+<li>A threat feed that fails (for example a server error at abuse.ch) is retried within 15 minutes instead of 12 hours.</li>
+<li>A broken or cut-off download no longer replaces a good list.</li>
+<li>Detection rules shows how old each feed's copy is and when a failed feed will be retried.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mlovelace112-maker/macsentinel-site/releases/download/v0.8.3/MacSentinel-0.8.3.zip" type="application/octet-stream" sparkle:edSignature="ssZhooMAiOziWJS3M69QAcn0WeHMCS9+t3RRP76tKdzBGQcIy8nf83StC+6V6c1Fx7/yWJNBuY8cDL0qFVhQCQ==" length="5660239"></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: FgGn9H7rpJBSfgEI1vkDpdM+0ZocXntk9SSthZXNAeBWx3kt4bCgEtPCM+Ey+nTxRQMEIH1NGrerH3VmVaaJAw==
+length: 1587
+-->
