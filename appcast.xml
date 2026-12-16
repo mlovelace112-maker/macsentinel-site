@@ -6,23 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://mlovelace112-maker.github.io/macsentinel-site/appcast.xml</link>
     <language>en</language>
     <item>
-      <title>MacSentinel 0.8.3</title>
-      <pubDate>Wed, 16 Dec 2026 10:21:51 +0000</pubDate>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>0.8.3</sparkle:shortVersionString>
+      <title>MacSentinel 0.8.4</title>
+      <pubDate>Wed, 16 Dec 2026 20:32:01 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.8.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<p>Threat feeds stay fresh</p>
+<p>MacSentinel 0.8.4</p>
 <ul>
-<li>A threat feed that fails (for example a server error at abuse.ch) is retried within 15 minutes instead of 12 hours.</li>
-<li>A broken or cut-off download no longer replaces a good list.</li>
-<li>Detection rules shows how old each feed's copy is and when a failed feed will be retried.</li>
+<li>No more false microphone alerts from "Hey Siri" listening: Apple's own background services (Siri, dictation, FaceTime calls) are trusted automatically.</li>
+<li>Trusted apps for the camera and microphone: Always Allow on alerts, and a trusted list on the Privacy page.</li>
+<li>Alerts name the app behind a helper program instead of the helper's file name.</li>
+<li>Trusted apps still alert while your screen is locked.</li>
 </ul>
       ]]></description>
-      <enclosure url="https://github.com/mlovelace112-maker/macsentinel-site/releases/download/v0.8.3/MacSentinel-0.8.3.zip" type="application/octet-stream" sparkle:edSignature="ssZhooMAiOziWJS3M69QAcn0WeHMCS9+t3RRP76tKdzBGQcIy8nf83StC+6V6c1Fx7/yWJNBuY8cDL0qFVhQCQ==" length="5660239"></enclosure>
+      <enclosure url="https://github.com/mlovelace112-maker/macsentinel-site/releases/download/v0.8.4/MacSentinel-0.8.4.zip" type="application/octet-stream" sparkle:edSignature="VsQk+1frvxj3O9iXUgByMTbnKfr9w39NfBET6l0rQF6lZ36axS2R+YbrgeKjUTMI1ajqIJMFazdg6n2EQBmtCg==" length="5695450"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FgGn9H7rpJBSfgEI1vkDpdM+0ZocXntk9SSthZXNAeBWx3kt4bCgEtPCM+Ey+nTxRQMEIH1NGrerH3VmVaaJAw==
-length: 1587
+edSignature: 5HnhL4NyKr9jB3veh7ZV9RnHFcEqj9jSLHiXVSoyA85dD+/fWH8lNSlvvDku2zdARC93RZinoUj41Kp5Bvn5Bw==
+length: 1716
 -->
